@@ -1,0 +1,35 @@
+table.dataTable thead {
+background-color:#ff851b;
+color:#fff;
+font-size: 14px;
+}
+
+table.dataTable tbody {
+background-color:#d2d6de;
+color:#111111;
+font-size: 12px;
+}
+
+table.dataTable tfoot {
+background-color:#ff851b;
+color:#fff;
+font-size: 16px;
+}
+
+table1.dataTable thead {
+background-color:#f56954;
+color:#fff;
+font-size: 14px;
+}
+
+table1.dataTable tbody {
+background-color:#d2d6de;
+color:#111111;
+font-size: 12px;
+}
+
+table1.dataTable tfoot {
+background-color:#f56954;
+color:#fff;
+font-size: 16px;
+}

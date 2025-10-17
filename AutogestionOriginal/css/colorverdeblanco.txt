@@ -1,0 +1,15 @@
+:root{
+	--color-fondo:#fefefe;
+	--color-barramenu: #3c765f;
+	--titulo-block:#ffff;
+	--titulo-block-botones:#ffff;		
+	--block-primario: #f3d6a8;
+	--fondo-tabla: #fefefe;   ;
+	--enca-tabla: #5cbddd   ;
+	--texto-titulo-tabla:#1c5f83;
+	--texto-montos:#e2ff07;
+	--color-pie:#567086;
+	--texto-tabla:#1c5f83;
+	--texto01:#3c765f;
+	--block-titutabla:#7ebea5;
+	}
